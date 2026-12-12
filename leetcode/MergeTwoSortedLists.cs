@@ -26,8 +26,8 @@ namespace leetcode
             Next = next;
         }
 
-        public LinkedListNode<T>? Next;
-        public T Data;
+        public LinkedListNode<T>? Next { get; set; }
+        public T Data { get; set; }
 
         public T[] ToArray()
         {
