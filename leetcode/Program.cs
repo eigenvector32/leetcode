@@ -7,7 +7,7 @@ namespace leetcode
     {
         static void Main(string[] args)
         {
-            List<ILeetCode> tasks = new List<ILeetCode> { new TwoSum(), new ValidParentheses(), new MergeTwoSortedLists(), new BestTimeToBuyAndSellStock(), new ValidPalindrome(), new InvertBinaryTree(), new ValidAnagram() };
+            List<ILeetCode> tasks = new List<ILeetCode> { new TwoSum(), new ValidParentheses(), new MergeTwoSortedLists(), new BestTimeToBuyAndSellStock(), new ValidPalindrome(), new InvertBinaryTree(), new ValidAnagram(), new Permutations() };
             StringBuilder output = new StringBuilder();
 
             foreach (ILeetCode task in tasks)
